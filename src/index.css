@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    scroll-behavior: smooth;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: #0b1120;
+    color: #f8fafc;
+  }
+  body,
+  #root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+  }
+  /* Mencegah judul section tertutup navbar sticky saat di-slide */
+  section[id] {
+    scroll-margin-top: 80px;
+  }
+}
