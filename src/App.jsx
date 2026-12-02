@@ -381,7 +381,7 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
     setGeneratedMessage(formattedText);
     setCopied(false);
 
-    const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(formattedText)}`;
+    const whatsappUrl = `https://wa.me/6282132690717?text=${encodeURIComponent(formattedText)}`;
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   };
 
