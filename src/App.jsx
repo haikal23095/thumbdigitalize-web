@@ -1094,9 +1094,11 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
           {/* Kolom 1: Identitas */}
           <div>
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-lg bg-cyan-500/15 border border-cyan-500/30 flex items-center justify-center">
-                <Cpu className="w-5 h-5 text-cyan-400" />
-              </div>
+              <img
+                src="/logo.PNG"
+                alt="ThumbDigitalize Logo"
+                className="w-9 h-9 object-contain rounded-lg transition-transform group-hover:scale-105"
+              />
               <span className="text-lg font-bold text-white">
                 Thumb<span className="text-cyan-400">Digitalize</span>
               </span>
