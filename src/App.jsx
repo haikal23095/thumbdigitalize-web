@@ -25,6 +25,8 @@ import {
   Building2,
   Recycle,
   Store,
+  User,
+  MessageCircle,
 } from "lucide-react";
 
 const InstagramIcon = ({ className = "w-5 h-5" }) => (
@@ -381,7 +383,7 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
     setGeneratedMessage(formattedText);
     setCopied(false);
 
-    const whatsappUrl = `https://wa.me/6282132690717?text=${encodeURIComponent(formattedText)}`;
+    const whatsappUrl = `https://wa.me/62882010515207?text=${encodeURIComponent(formattedText)}`;
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   };
 
@@ -982,36 +984,81 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
               </p>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-              {/* Kartu Founder */}
-              <div className="lg:col-span-5 rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-cyan-950/30 border border-cyan-500/30 p-7 sm:p-8 flex flex-col justify-between shadow-xl">
+            {/* Jajaran Inti: Founder/Owner & Lead Developer */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch mb-6">
+              {/* Kartu Founder / Owner (Placeholder Foto & Nama) */}
+              <div className="rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-amber-950/30 border border-amber-500/30 p-7 sm:p-8 flex flex-col justify-between shadow-xl">
+                <div>
+                  <div className="flex items-center gap-4">
+                    <div
+                      aria-label="Foto Founder & Owner belum tersedia"
+                      className="w-20 h-20 rounded-full bg-gradient-to-br from-amber-500/20 to-orange-600/20 border-2 border-dashed border-amber-400/50 text-amber-300 flex items-center justify-center shadow-lg shadow-amber-500/10 shrink-0"
+                    >
+                      <User className="w-9 h-9" />
+                    </div>
+                    <div>
+                      <span className="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 mb-1">
+                        Founder & Owner
+                      </span>
+                      <h3 className="text-xl font-bold text-white">
+                        Muhammad Hafif Al-Firdaus
+                      </h3>
+                      <p className="text-xs text-slate-400 flex items-center gap-1 mt-0.5">
+                        <MapPin className="w-3.5 h-3.5 text-amber-400" />
+                        Manajemen Tim & Operasional Proyek
+                      </p>
+                    </div>
+                  </div>
+
+                  <p className="mt-5 text-sm text-slate-300 leading-relaxed">
+                    Bertanggung jawab memanajemen keseluruhan tim, mengoordinasi
+                    alur kerja proyek dari tahap konsultasi hingga serah terima,
+                    serta menjaga komunikasi dan kualitas layanan agar setiap
+                    klien UMKM mendapat hasil terbaik.
+                  </p>
+                </div>
+
+                <div className="mt-6 pt-5 border-t border-slate-800/80 flex flex-wrap gap-2">
+                  <span className="text-[11px] font-mono px-2.5 py-1 rounded-md bg-slate-800/90 text-amber-300 border border-slate-700/70">
+                    Team Management
+                  </span>
+                  <span className="text-[11px] font-mono px-2.5 py-1 rounded-md bg-slate-800/90 text-cyan-300 border border-slate-700/70">
+                    Project Coordination
+                  </span>
+                  <span className="text-[11px] font-mono px-2.5 py-1 rounded-md bg-slate-800/90 text-emerald-300 border border-slate-700/70">
+                    Client Relations
+                  </span>
+                </div>
+              </div>
+
+              {/* Kartu Lead Developer */}
+              <div className="rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-cyan-950/30 border border-cyan-500/30 p-7 sm:p-8 flex flex-col justify-between shadow-xl">
                 <div>
                   <div className="flex items-center gap-4">
                     <img
                       src="/images/profile/foto-profile.png"
-                      alt="Haikal Firmansyah — Founder ThumbDigitalize"
+                      alt="Haikal Firmansyah — Lead Developer ThumbDigitalize"
                       className="w-20 h-20 rounded-full object-cover object-top border-2 border-cyan-400/50 shadow-lg shadow-cyan-500/20 shrink-0 bg-slate-800"
                     />
                     <div>
                       <span className="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 mb-1">
-                        Founder & Lead Developer
+                        Lead Developer
                       </span>
                       <h3 className="text-xl font-bold text-white">
                         Haikal Firmansyah
                       </h3>
                       <p className="text-xs text-slate-400 flex items-center gap-1 mt-0.5">
                         <MapPin className="w-3.5 h-3.5 text-amber-400" />
-                        Mojokerto & Bangkalan — Remote Seluruh Indonesia
+                        Lead Developer & IT Operate
                       </p>
                     </div>
                   </div>
 
                   <p className="mt-5 text-sm text-slate-300 leading-relaxed">
-                    Berawal dari membantu kedai kopi dan usaha lokal di
-                    Mojokerto agar lebih mudah ditemukan pelanggan dan tidak
-                    terbebani potongan komisi aplikasi. Fokus merancang web
-                    katalog cepat, sistem Mini-ERP, hingga integrasi AI yang
-                    praktis dipakai pemilik usaha.
+                    Memimpin pengembangan teknis di ThumbDigitalize. Fokus
+                    merancang web katalog cepat, kalkulator order WhatsApp,
+                    sistem Mini-ERP, hingga integrasi AI yang praktis dipakai
+                    pemilik usaha.
                   </p>
                 </div>
 
@@ -1027,63 +1074,62 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
                   </span>
                 </div>
               </div>
+            </div>
 
-              {/* Kartu Peran & Kolaborator */}
-              <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-5">
-                <div className="rounded-2xl bg-slate-900/70 backdrop-blur-md border border-slate-800 p-6 flex flex-col justify-between">
-                  <div>
-                    <div className="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mb-4">
-                      <Layers className="w-5 h-5" />
-                    </div>
-                    <h4 className="text-base font-bold text-white">
-                      UI/UX & Visual Produk
-                    </h4>
-                    <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
-                      Menata foto menu, hierarki harga, dan tampilan
-                      mobile-first agar pengunjung langsung paham dan tertarik
-                      order.
-                    </p>
+            {/* Kartu Peran & Divisi Tim */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+              <div className="rounded-2xl bg-slate-900/70 backdrop-blur-md border border-slate-800 p-6 flex flex-col justify-between">
+                <div>
+                  <div className="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mb-4">
+                    <Layers className="w-5 h-5" />
                   </div>
-                  <span className="mt-5 text-[11px] font-semibold text-cyan-400">
-                    Divisi Desain & Katalog
-                  </span>
+                  <h4 className="text-base font-bold text-white">
+                    UI/UX & Visual Produk
+                  </h4>
+                  <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                    Menata foto menu, hierarki harga, dan tampilan mobile-first
+                    agar pengunjung langsung paham dan tertarik order.
+                  </p>
                 </div>
+                <span className="mt-5 text-[11px] font-semibold text-cyan-400">
+                  Divisi Desain & Katalog
+                </span>
+              </div>
 
-                <div className="rounded-2xl bg-slate-900/70 backdrop-blur-md border border-slate-800 p-6 flex flex-col justify-between">
-                  <div>
-                    <div className="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-4">
-                      <Code2 className="w-5 h-5" />
-                    </div>
-                    <h4 className="text-base font-bold text-white">
-                      Engineering & Sistem
-                    </h4>
-                    <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
-                      Membangun kalkulator order WhatsApp, web profil instansi,
-                      hingga dashboard pembukuan & stok multi-toko.
-                    </p>
+              <div className="rounded-2xl bg-slate-900/70 backdrop-blur-md border border-slate-800 p-6 flex flex-col justify-between">
+                <div>
+                  <div className="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-4">
+                    <Code2 className="w-5 h-5" />
                   </div>
-                  <span className="mt-5 text-[11px] font-semibold text-amber-400">
-                    Divisi Web & Mini-ERP
-                  </span>
+                  <h4 className="text-base font-bold text-white">
+                    Engineering & Sistem
+                  </h4>
+                  <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                    Membangun kalkulator order WhatsApp, web profil instansi,
+                    hingga dashboard pembukuan & stok multi-toko.
+                  </p>
                 </div>
+                <span className="mt-5 text-[11px] font-semibold text-amber-400">
+                  Divisi Web & Mini-ERP
+                </span>
+              </div>
 
-                <div className="rounded-2xl bg-slate-900/70 backdrop-blur-md border border-slate-800 p-6 flex flex-col justify-between">
-                  <div>
-                    <div className="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mb-4">
-                      <ShieldCheck className="w-5 h-5" />
-                    </div>
-                    <h4 className="text-base font-bold text-white">
-                      Pendampingan & Maps
-                    </h4>
-                    <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
-                      Setup Google Maps bisnis, panduan pakai untuk admin toko,
-                      dan dukungan revisi hingga website benar-benar siap jalan.
-                    </p>
+              <div className="rounded-2xl bg-slate-900/70 backdrop-blur-md border border-slate-800 p-6 flex flex-col justify-between">
+                <div>
+                  <div className="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mb-4">
+                    <ShieldCheck className="w-5 h-5" />
                   </div>
-                  <span className="mt-5 text-[11px] font-semibold text-emerald-400">
-                    Support & Optimasi Lokal
-                  </span>
+                  <h4 className="text-base font-bold text-white">
+                    Pendampingan & Maps
+                  </h4>
+                  <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                    Setup Google Maps bisnis, panduan pakai untuk admin toko,
+                    dan dukungan revisi hingga website benar-benar siap jalan.
+                  </p>
                 </div>
+                <span className="mt-5 text-[11px] font-semibold text-emerald-400">
+                  Support & Optimasi Lokal
+                </span>
               </div>
             </div>
           </div>
@@ -1280,6 +1326,17 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
             <ul className="mt-3 space-y-2.5 text-sm text-slate-300">
               <li>
                 <a
+                  href="https://wa.me/62882010515207?text=Halo%20Kak%20Haikal%20(ThumbDigitalize)%2C%20saya%20ingin%20konsultasi%20layanan%20digitalisasi%20UMKM."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 hover:text-emerald-400 transition-colors"
+                >
+                  <MessageCircle className="w-4 h-4 text-emerald-400" />
+                  <span>WhatsApp: +62 882-0105-15207</span>
+                </a>
+              </li>
+              <li>
+                <a
                   href="https://instagram.com/thumbdigitalize"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1455,6 +1512,18 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
           </div>
         </div>
       )}
+
+      {/* TOMBOL FLOATING WHATSAPP CONTACT PERSON */}
+      <a
+        href="https://wa.me/62882010515207?text=Halo%20Kak%20Haikal%20(ThumbDigitalize)%2C%20saya%20ingin%20konsultasi%20layanan%20digitalisasi%20UMKM."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat WhatsApp Contact Person"
+        className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm shadow-xl shadow-emerald-500/30 transition-all hover:scale-105"
+      >
+        <MessageCircle className="w-5 h-5" />
+        <span className="hidden sm:inline">Chat WhatsApp</span>
+      </a>
     </div>
   );
 }
