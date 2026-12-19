@@ -26,6 +26,7 @@ import {
   Recycle,
   Store,
   User,
+  Users,
   MessageCircle,
 } from "lucide-react";
 
@@ -607,8 +608,8 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
               {[
                 {
                   icon: ShieldCheck,
-                  label: "Bayar Setelah Jadi",
-                  sub: "Tanpa DP berisiko di awal",
+                  label: "Pelunasan Setelah Jadi",
+                  sub: "DP 30% - 50%",
                 },
                 {
                   icon: Smartphone,
@@ -1003,8 +1004,8 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
                       <h3 className="text-xl font-bold text-white">
                         Muhammad Hafif Al-Firdaus
                       </h3>
-                      <p className="text-xs text-slate-400 flex items-center gap-1 mt-0.5">
-                        <MapPin className="w-3.5 h-3.5 text-amber-400" />
+                      <p className="text-xs text-slate-400 flex items-center gap-1.5 mt-0.5">
+                        <Users className="w-3.5 h-3.5 text-amber-400 shrink-0" />
                         Manajemen Tim & Operasional Proyek
                       </p>
                     </div>
@@ -1047,8 +1048,8 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
                       <h3 className="text-xl font-bold text-white">
                         Haikal Firmansyah
                       </h3>
-                      <p className="text-xs text-slate-400 flex items-center gap-1 mt-0.5">
-                        <MapPin className="w-3.5 h-3.5 text-amber-400" />
+                      <p className="text-xs text-slate-400 flex items-center gap-1.5 mt-0.5">
+                        <Terminal className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
                         Lead Developer & IT Operate
                       </p>
                     </div>
@@ -1290,10 +1291,9 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
               </span>
             </div>
             <p className="mt-3 text-sm text-slate-400 leading-relaxed max-w-sm">
-              Agensi IT freelance oleh{" "}
-              <strong className="text-slate-200">Haikal Firmansyah</strong>.
-              Membantu UMKM naik kelas lewat katalog digital, optimasi Google
-              Maps, dan sistem operasional berbasis web.
+              Agensi IT &amp; solusi digital yang membantu UMKM naik kelas lewat
+              katalog digital, optimasi Google Maps, dan sistem operasional
+              berbasis web.
             </p>
           </div>
 
@@ -1372,7 +1372,7 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
 
         <div className="max-w-7xl mx-auto mt-10 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>
-            © {new Date().getFullYear()} ThumbDigitalize by Haikal Firmansyah.
+            © {new Date().getFullYear()} ThumbDigitalize.
             All rights reserved.
           </p>
           <p>
