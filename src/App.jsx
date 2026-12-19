@@ -473,6 +473,12 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
               Paket Harga
             </a>
             <a
+              href="#tentang"
+              className="hover:text-cyan-400 transition-colors"
+            >
+              Tim & Founder
+            </a>
+            <a
               href="#konsultasi"
               className="px-4 py-2.5 rounded-xl bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 hover:bg-cyan-500 hover:text-slate-950 font-semibold transition-all"
             >
@@ -518,6 +524,13 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
               className="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-slate-800/80 hover:text-cyan-400 font-medium"
             >
               Paket Harga Transparan
+            </a>
+            <a
+              href="#tentang"
+              onClick={() => setMobileMenuOpen(false)}
+              className="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-slate-800/80 hover:text-cyan-400 font-medium"
+            >
+              Tim & Founder
             </a>
             <a
               href="#konsultasi"
@@ -949,6 +962,133 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
           </div>
         </section>
 
+        {/* TENTANG / ORANG DI BALIK THUMBDIGITALIZE */}
+        <section
+          id="tentang"
+          className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 border-t border-slate-800/70"
+        >
+          <div className="max-w-7xl mx-auto">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="text-xs font-bold uppercase tracking-widest text-cyan-400">
+                Di Balik Layar
+              </span>
+              <h2 className="mt-2 text-2xl sm:text-4xl font-bold text-white">
+                Siapa di Balik ThumbDigitalize?
+              </h2>
+              <p className="mt-3 text-slate-400 text-sm sm:text-base">
+                Dikerjakan langsung oleh praktisi IT lokal yang paham kondisi
+                lapangan UMKM—komunikasi santai, transparan, dan bertanggung
+                jawab penuh dari desain sampai sistem siap dipakai.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+              {/* Kartu Founder */}
+              <div className="lg:col-span-5 rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-cyan-950/30 border border-cyan-500/30 p-7 sm:p-8 flex flex-col justify-between shadow-xl">
+                <div>
+                  <div className="flex items-center gap-4">
+                    <img
+                      src="/images/profile/foto-profile.png"
+                      alt="Haikal Firmansyah — Founder ThumbDigitalize"
+                      className="w-20 h-20 rounded-full object-cover object-top border-2 border-cyan-400/50 shadow-lg shadow-cyan-500/20 shrink-0 bg-slate-800"
+                    />
+                    <div>
+                      <span className="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 mb-1">
+                        Founder & Lead Developer
+                      </span>
+                      <h3 className="text-xl font-bold text-white">
+                        Haikal Firmansyah
+                      </h3>
+                      <p className="text-xs text-slate-400 flex items-center gap-1 mt-0.5">
+                        <MapPin className="w-3.5 h-3.5 text-amber-400" />
+                        Mojokerto & Bangkalan — Remote Seluruh Indonesia
+                      </p>
+                    </div>
+                  </div>
+
+                  <p className="mt-5 text-sm text-slate-300 leading-relaxed">
+                    Berawal dari membantu kedai kopi dan usaha lokal di
+                    Mojokerto agar lebih mudah ditemukan pelanggan dan tidak
+                    terbebani potongan komisi aplikasi. Fokus merancang web
+                    katalog cepat, sistem Mini-ERP, hingga integrasi AI yang
+                    praktis dipakai pemilik usaha.
+                  </p>
+                </div>
+
+                <div className="mt-6 pt-5 border-t border-slate-800/80 flex flex-wrap gap-2">
+                  <span className="text-[11px] font-mono px-2.5 py-1 rounded-md bg-slate-800/90 text-cyan-300 border border-slate-700/70">
+                    Full-Stack Web
+                  </span>
+                  <span className="text-[11px] font-mono px-2.5 py-1 rounded-md bg-slate-800/90 text-amber-300 border border-slate-700/70">
+                    UMKM Digitalization
+                  </span>
+                  <span className="text-[11px] font-mono px-2.5 py-1 rounded-md bg-slate-800/90 text-emerald-300 border border-slate-700/70">
+                    AI & Automation
+                  </span>
+                </div>
+              </div>
+
+              {/* Kartu Peran & Kolaborator */}
+              <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-5">
+                <div className="rounded-2xl bg-slate-900/70 backdrop-blur-md border border-slate-800 p-6 flex flex-col justify-between">
+                  <div>
+                    <div className="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 mb-4">
+                      <Layers className="w-5 h-5" />
+                    </div>
+                    <h4 className="text-base font-bold text-white">
+                      UI/UX & Visual Produk
+                    </h4>
+                    <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                      Menata foto menu, hierarki harga, dan tampilan
+                      mobile-first agar pengunjung langsung paham dan tertarik
+                      order.
+                    </p>
+                  </div>
+                  <span className="mt-5 text-[11px] font-semibold text-cyan-400">
+                    Divisi Desain & Katalog
+                  </span>
+                </div>
+
+                <div className="rounded-2xl bg-slate-900/70 backdrop-blur-md border border-slate-800 p-6 flex flex-col justify-between">
+                  <div>
+                    <div className="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-4">
+                      <Code2 className="w-5 h-5" />
+                    </div>
+                    <h4 className="text-base font-bold text-white">
+                      Engineering & Sistem
+                    </h4>
+                    <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                      Membangun kalkulator order WhatsApp, web profil instansi,
+                      hingga dashboard pembukuan & stok multi-toko.
+                    </p>
+                  </div>
+                  <span className="mt-5 text-[11px] font-semibold text-amber-400">
+                    Divisi Web & Mini-ERP
+                  </span>
+                </div>
+
+                <div className="rounded-2xl bg-slate-900/70 backdrop-blur-md border border-slate-800 p-6 flex flex-col justify-between">
+                  <div>
+                    <div className="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mb-4">
+                      <ShieldCheck className="w-5 h-5" />
+                    </div>
+                    <h4 className="text-base font-bold text-white">
+                      Pendampingan & Maps
+                    </h4>
+                    <p className="mt-2 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                      Setup Google Maps bisnis, panduan pakai untuk admin toko,
+                      dan dukungan revisi hingga website benar-benar siap jalan.
+                    </p>
+                  </div>
+                  <span className="mt-5 text-[11px] font-semibold text-emerald-400">
+                    Support & Optimasi Lokal
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* FORM KONSULTASI / PEMESANAN CEPAT INTERAKTIF */}
         <section
           id="konsultasi"
@@ -1140,7 +1280,7 @@ Mohon info langkah selanjutnya ya Kak. Terima kasih!`;
             <ul className="mt-3 space-y-2.5 text-sm text-slate-300">
               <li>
                 <a
-                  href="https://instagram.com/thumdigitalize"
+                  href="https://instagram.com/thumbdigitalize"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 hover:text-cyan-400 transition-colors"
